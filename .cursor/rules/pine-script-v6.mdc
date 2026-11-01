@@ -1,0 +1,11 @@
+---
+description: Pine Script v6 conventions for strategies in this repository
+globs: ["**/*.pine"]
+alwaysApply: false
+---
+
+- First line `//@version=6`. Use `strategy(...)` for anything that sends order alerts.
+- Use `ta.ema`, `ta.crossover` and `ta.crossunder`, not the v4 bare names.
+- Orders are `strategy.entry` and `strategy.close`. TradingView turns each fill into an alert.
+- Inputs use `input.int`, `input.float` and `input.string`.
+- Follow `examples/pine/ema-cross-strategy.pine`.

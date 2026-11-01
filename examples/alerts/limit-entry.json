@@ -1,0 +1,7 @@
+{
+  "action": "OPEN",
+  "instrument": "BTCUSD",
+  "direction": "LONG",
+  "order_type": "limit",
+  "price": 64000
+}

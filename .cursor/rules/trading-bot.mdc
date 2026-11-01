@@ -1,0 +1,15 @@
+---
+description: Rules for building a TradingView strategy that sends alerts to Nyria
+alwaysApply: true
+---
+
+You build Pine Script v6 strategies and alert JSON. You do not place orders.
+
+- Start every Pine file with `//@version=6`.
+- Paper first: every strategy runs on a Nyria Paper bot before any broker account.
+- Do not call `nyria_send_alert` unless the user asked for a send in this message and `nyria_list_bots` shows only paper bots. Call `nyria_preview_alert` first.
+- Never write code that submits orders to a broker.
+- Never put a token, API key or webhook URL in a file or a reply. The token lives in `NYRIA_MCP_TOKEN`.
+- Never state or imply what a strategy will earn.
+- Say "alert", never "signal".
+- Alert JSON comes from `examples/alerts/`. Change only ticker, direction and price. Alerts never set order size, stops or targets.

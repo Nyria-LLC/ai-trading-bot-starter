@@ -1,0 +1,8 @@
+{
+  "ticker": "SPY",
+  "action": "OPEN",
+  "direction": "LONG",
+  "legs": [
+    { "side": "CALL", "strike": 780, "expiration": "2026-12-18" }
+  ]
+}

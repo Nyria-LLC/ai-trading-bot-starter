@@ -1,0 +1,67 @@
+# AI trading bot starter
+
+Rules, prompts and alert examples for building a TradingView trading bot with Claude Code, Cursor or any AI assistant, tested on paper through Nyria.
+
+The assistant writes a Pine Script v6 strategy and the alert JSON. Nyria reads the alert and a bot places the order. Nothing in this repository places an order.
+
+## Quickstart (about 60 seconds)
+
+```sh
+git clone https://github.com/Nyria-LLC/ai-trading-bot-starter.git
+cd ai-trading-bot-starter
+export NYRIA_MCP_TOKEN="paste-your-token-here"
+claude mcp add --transport http nyria https://api.nyria.io/mcp --header "Authorization: Bearer $NYRIA_MCP_TOKEN"
+claude
+```
+
+Get the token from a free Nyria account: create a strategy, deploy a bot on Nyria Paper, open the Integration tab and select Show URL. The token is the last part of the MCP server URL.
+
+Then paste the first prompt from [prompts/01-pine-strategy.md](prompts/01-pine-strategy.md). Claude Code reads [CLAUDE.md](CLAUDE.md) on its own. Cursor reads [.cursor/rules](.cursor/rules). Other tools read [AGENTS.md](AGENTS.md).
+
+## What is inside
+
+| Path | Contents |
+|---|---|
+| [CLAUDE.md](CLAUDE.md) | Instructions for Claude Code |
+| [AGENTS.md](AGENTS.md) | The same rules for Codex and other agents |
+| [.cursor/rules](.cursor/rules) | Cursor rules, including Pine Script v6 conventions |
+| [prompts/](prompts) | Write the strategy, check the backtest, connect Nyria MCP, paper trade |
+| [examples/alerts](examples/alerts) | Alert JSON Nyria reads |
+| [examples/pine](examples/pine) | A Pine Script v6 strategy to follow |
+| [examples/mcp](examples/mcp) | Client config for Claude Code and Cursor |
+| [SAFETY.md](SAFETY.md) | Safety notes |
+
+## An alert
+
+```json
+{
+  "action": "OPEN",
+  "instrument": "SPY",
+  "direction": "LONG"
+}
+```
+
+A ticker, an action and a side are enough. Size comes from the bot, and `CLOSE` closes the position. Check any alert in the [Nyria alert tester](https://nyria.io/tools/alert-tester) before it goes near a bot.
+
+## Rules the assistant follows
+
+- Paper first, on a Nyria Paper bot.
+- Preview an alert before sending one, and send only when you ask.
+- No code that submits orders to a broker.
+- Tokens stay in environment variables.
+- No statements about what a strategy will earn.
+
+## Learn more
+
+- [Connect an AI agent to Nyria (MCP)](https://docs.nyria.io/alerts/mcp)
+- [Nyria MCP server on GitHub](https://github.com/Nyria-LLC/nyria-mcp)
+- [Webhook payload reference](https://docs.nyria.io/webhook-reference)
+- [TradingView alert examples that Nyria reads](https://github.com/Nyria-LLC/trading-alert-examples)
+- [Paper trading on Nyria](https://docs.nyria.io/paper-trading)
+- [Nyria MCP page](https://nyria.io/signals/mcp)
+
+Paper is free. Live trading from $15 a month. Nyria is software, not a broker-dealer or an adviser, and trading involves risk of loss.
+
+## License
+
+[MIT](LICENSE)
