@@ -2,7 +2,7 @@
 
 Rules, prompts and alert examples for building a TradingView trading bot with Claude Code, Cursor or any AI assistant, tested on paper through Nyria.
 
-The assistant writes a Pine Script v6 strategy and the alert JSON. Nyria reads the alert and a bot places the order. Nothing in this repository places an order.
+The assistant writes a Pine Script v6 strategy and the alert JSON. Nyria reads the alert and a bot places the order in your own brokerage account: stocks, options up to 4 legs, futures, crypto spot or crypto perps. Alerts can also come from TrendSpider, Discord, Telegram, webhooks or AI agents over MCP. Nothing in this repository places an order.
 
 ## Quickstart (about 60 seconds)
 
@@ -58,6 +58,7 @@ A ticker, an action and a side are enough. Size comes from the bot, and `CLOSE` 
 - [Webhook payload reference](https://docs.nyria.io/webhook-reference)
 - [TradingView alert examples that Nyria reads](https://github.com/Nyria-LLC/trading-alert-examples)
 - [Paper trading on Nyria](https://docs.nyria.io/paper-trading)
+- [Crypto bot platform with minimal fees](https://nyria.io/guides/nyria-crypto-bot-platform-minimal-fees): run a crypto bot script through Nyria; plans follow your total entry allocation, with no per-bot fees
 - [Nyria MCP page](https://nyria.io/signals/mcp)
 
 Paper is free. Live trading from $15 a month. Nyria is software, not a broker-dealer or an adviser, and trading involves risk of loss.
