@@ -2,21 +2,35 @@
 
 Rules, prompts and alert examples for building a TradingView trading bot with Claude Code, Cursor or any AI assistant, tested on paper through Nyria.
 
+[![License: MIT](https://img.shields.io/github/license/Nyria-LLC/ai-trading-bot-starter)](LICENSE)
+[![Pine Script v6](https://img.shields.io/badge/Pine%20Script-v6-2962FF)](examples/pine)
+[![Paper first](https://img.shields.io/badge/paper-first-2ea44f)](SAFETY.md)
+[![GitHub stars](https://img.shields.io/github/stars/Nyria-LLC/ai-trading-bot-starter?style=flat)](https://github.com/Nyria-LLC/ai-trading-bot-starter/stargazers)
+
+![The starter's alert example and prompts](docs/demo/demo.gif)
+
 The assistant writes a Pine Script v6 strategy and the alert JSON. Nyria reads the alert and a bot places the order in your own brokerage account: stocks, options up to 4 legs, futures, crypto spot or crypto perps. Alerts can also come from TrendSpider, Discord, Telegram, webhooks or AI agents over MCP. Nothing in this repository places an order.
 
-## Quickstart (about 60 seconds)
+## Try it in 30 seconds
 
 ```sh
 git clone https://github.com/Nyria-LLC/ai-trading-bot-starter.git
 cd ai-trading-bot-starter
-export NYRIA_MCP_TOKEN="paste-your-token-here"
-claude mcp add --transport http nyria https://api.nyria.io/mcp --header "Authorization: Bearer $NYRIA_MCP_TOKEN"
 claude
 ```
 
+No account and no token. Paste the prompt from [prompts/01-pine-strategy.md](prompts/01-pine-strategy.md) and fill in your idea. Claude Code reads [CLAUDE.md](CLAUDE.md) on its own and writes a Pine Script v6 strategy plus the alert message. Cursor reads [.cursor/rules](.cursor/rules). Other tools read [AGENTS.md](AGENTS.md).
+
+## Test it on paper (about 60 seconds more)
+
 Get the token from a free Nyria account: create a strategy, deploy a bot on Nyria Paper, open the Integration tab and select Show URL. The token is the last part of the MCP server URL.
 
-Then paste the first prompt from [prompts/01-pine-strategy.md](prompts/01-pine-strategy.md). Claude Code reads [CLAUDE.md](CLAUDE.md) on its own. Cursor reads [.cursor/rules](.cursor/rules). Other tools read [AGENTS.md](AGENTS.md).
+```sh
+export NYRIA_MCP_TOKEN="paste-your-token-here"
+claude mcp add --transport http nyria https://api.nyria.io/mcp --header "Authorization: Bearer $NYRIA_MCP_TOKEN"
+```
+
+Then follow [prompts/03-connect-nyria-mcp.md](prompts/03-connect-nyria-mcp.md) and [prompts/04-paper-trade-first.md](prompts/04-paper-trade-first.md).
 
 ## What is inside
 
