@@ -65,6 +65,13 @@ A ticker, an action and a side are enough. Size comes from the bot, and `CLOSE` 
 - Tokens stay in environment variables.
 - No statements about what a strategy will earn.
 
+## Guides
+
+Paper trading, from the two ways the starter sends alerts:
+
+- [TradingView alerts to Nyria Paper](https://nyria.io/automate/tradingview-to-paper)
+- [AI agent to Nyria Paper with MCP](https://nyria.io/automate/mcp-to-paper)
+
 ## Learn more
 
 - [Connect an AI agent to Nyria (MCP)](https://docs.nyria.io/alerts/mcp)
