@@ -3,6 +3,6 @@
   "action": "OPEN",
   "direction": "LONG",
   "legs": [
-    { "side": "CALL", "strike": 780, "expiration": "2026-12-18" }
+    { "side": "CALL", "strike": 780, "expiration": "2027-03-19" }
   ]
 }
