@@ -25,5 +25,5 @@ This repository is a starter for building a trading bot with an AI coding assist
 ## Alert facts
 
 - Needs a ticker and an action. `OPEN` or `CLOSE` with `LONG` or `SHORT` states the side. `buy` and `sell` also work.
-- Size comes from the bot. Market and limit orders only. `CLOSE` closes the whole position.
+- Size comes from the bot. Market and limit orders only. `CLOSE` closes the whole position. With Allow trims on, a percent or quantity closes part. Spreads close in full.
 - Reference: https://docs.nyria.io/webhook-reference and https://docs.nyria.io/alerts/mcp

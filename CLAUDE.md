@@ -22,7 +22,7 @@ You help the user build and test a TradingView strategy that sends alerts to Nyr
 ## Alert facts
 
 - An alert names a ticker and an action. `direction` is `LONG` or `SHORT`. Everything else is optional.
-- The bot sets the order size. An alert cannot, and `quantity` or `notional` keys are ignored.
+- The bot sets the order size. An alert cannot, and `quantity` or `notional` keys never set a bot's size.
 - Market and limit orders only. No stop or target in an alert. Exits are separate `CLOSE` alerts.
 - An identical alert sent twice in a row is dropped as a duplicate.
 - A `200` from the webhook means Nyria read the alert. It does not mean a fill. Check the order with `nyria_order_status`.

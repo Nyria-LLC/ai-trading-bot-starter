@@ -14,8 +14,8 @@ Every file here is an alert Nyria reads. The AI assistant copies one of these sh
 
 Rules the AI must keep:
 
-- An alert never sets the order size. The bot's settings do, and a `quantity` or `notional` key is ignored.
+- An alert never sets the order size. The bot's settings do, and a `quantity` or `notional` key never sets a bot's size.
 - Nyria places market and limit orders only. No stop or target goes in an alert. Exits are alerts of their own.
-- `CLOSE` closes the whole position. There is no partial close.
+- `CLOSE` closes the whole position. With Allow trims on, a percent or quantity closes part. Spreads close in full.
 - Check any alert in the [alert tester](https://nyria.io/tools/alert-tester) before it goes near a bot.
 - Field reference: [Nyria webhook payload reference](https://docs.nyria.io/webhook-reference).
