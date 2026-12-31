@@ -71,6 +71,7 @@ Paper trading, from the two ways the starter sends alerts:
 
 - [TradingView alerts to Nyria Paper](https://nyria.io/automate/tradingview-to-paper)
 - [AI agent to Nyria Paper with MCP](https://nyria.io/automate/mcp-to-paper)
+- [ChatGPT trading bot guide](https://nyria.io/guides/chatgpt-trading-bot)
 
 ## Learn more
 
